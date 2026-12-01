@@ -11,3 +11,4 @@
 - To interact with Convex use CLI.
 - Cloudflare bindings are available via `import { env } from "cloudflare:workers"`. After changing `wrangler.jsonc` run `pnpm run cf-typegen`.
 - Use TanStack Start server functions (`createServerFn`) for server-side logic and file-based routes in `src/routes`.
+- Commit + push = automatic deploy to cloudflare workers and automatic deploy to convex if configured.
